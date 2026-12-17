@@ -1,0 +1,220 @@
+﻿id,url,price_vnd,area_m2,ward,district,desc_private_wc,air_conditioner,water_heater,washing_machine,price_per_m2,n_flags,reasons
+958,https://phongtro123.com/o-chung-cu-cao-cap-cuc-chill-gia-deal-cuc-soc-chi-tu-990k-thang-o-ngay-phong-hien-dai-full-tien-ich-pr696115.html,990000.0,165.0,Hà Đông,Hà Đông,0,1,1,1,6000.0,5,"gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+1662,https://phongtro123.com/ngo-60-huu-le-studio-full-noi-that-ngo-thoang-oto-do-cua-pr676928.html,28000000.0,23.0,Đại Thanh,Thanh Trì,0,1,1,1,1217391.3043478262,5,"gia_m2_ngoai_nguong, price_4sigma, ppm2_IQR, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+1923,https://phongtro123.com/tim-ban-o-ghep-136-chua-lang-gan-benh-vien-nhi-tw-bao-dnc-1tr750k-pr649911.html,17500000.0,25.0,Láng,Đống Đa,0,1,1,1,700000.0,5,"gia_m2_ngoai_nguong, price_4sigma, ppm2_IQR, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+3072,https://phongtro123.com/cho-thue-phong-tro-gan-cho-buoi-pr617496.html,28000000.0,20.0,Nghĩa Đô,Cầu Giấy,0,1,1,0,1400000.0,5,"gia_m2_ngoai_nguong, price_4sigma, ppm2_IQR, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+3229,https://phongtro123.com/cho-thue-phong-tro-hoang-mai-ha-noi-pr602343.html,300000.0,40.0,Thượng Cát,Bắc Từ Liêm,1,0,0,0,7500.0,5,"gia_ngoai_nguong, gia_m2_ngoai_nguong, ppm2_IQR, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+804,https://phongtro123.com/ngo-62-tran-thai-tong-lo-goc-2-mat-o-to-do-cua-50m2-pr701450.html,13200000.0,50.0,Cầu Giấy,Cầu Giấy,0,1,0,1,264000.0,4,"price_4sigma, ppm2_IQR, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+1242,https://phongtro123.com/khai-truong-20p-ccmn-dep-rong-thoang-nha-moi-38m2-bep-rieng-may-giat-rieng-oto-do-cua-pr688739.html,4800000.0,352.0,Từ Liêm,Nam Từ Liêm,0,1,0,1,13636.363636363636,4,"area_ngoai_nguong, gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR_theo_quan"
+717,https://phongtro123.com/toa-moi-17-trinh-van-bo-gia-4tr800-pr702914.html,4800000.0,352.0,Xuân Phương,Nam Từ Liêm,0,1,0,1,13636.363636363636,4,"area_ngoai_nguong, gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR_theo_quan"
+1102,https://phongtro123.com/minh-can-pass-phong-ngach-86-trung-kinh-cuoi-thang-10-pr693204.html,5200000.0,1.0,Trung Giã,Sóc Sơn,1,1,1,0,5200000.0,4,"area_ngoai_nguong, gia_m2_ngoai_nguong, ppm2_IQR, ppm2_IQR_theo_quan"
+1385,https://phongtro123.com/cho-thue-phong-sieu-xin-gac-lung-ban-cong-thoang-full-do-cao-cap-tai-yen-hoa-cau-giay-pr685161.html,6000000.0,1.0,Cầu Giấy,Cầu Giấy,0,1,1,1,6000000.0,4,"area_ngoai_nguong, gia_m2_ngoai_nguong, ppm2_IQR, ppm2_IQR_theo_quan"
+251,https://phongtro123.com/dia-chi-so-5-ngo-376-khuong-dinh-thanh-xuan-31-8-trong-p404-pr711751.html,5000000.0,0.0,Khương Đình,Thanh Xuân,0,1,0,1,inf,4,"area_ngoai_nguong, gia_m2_ngoai_nguong, ppm2_IQR, ppm2_IQR_theo_quan"
+2565,https://phongtro123.com/cho-thue-nha-tro-lau-dai-tai-quoc-oai-dt-400m2-nha-vuon-gia-sieu-mem-chi-1-5-trieu-thang-pr648852.html,1500000.0,400.0,Quốc Oai,Quốc Oai,0,0,0,0,3750.0,4,"area_ngoai_nguong, gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR"
+2707,https://phongtro123.com/tingtong-phong-xinh-cuoi-duong-chien-thang-ban-cong-oto-do-cua-pr623762.html,355000.0,25.0,Hà Đông,Hà Đông,1,0,0,0,14200.0,4,"gia_ngoai_nguong, gia_m2_ngoai_nguong, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+4285,https://phongtro123.com/cho-thue-phong-tro-duong-chua-lang-chi-2tr-pr309928.html,2000000.0,0.0,Láng,Đống Đa,0,1,1,1,inf,4,"area_ngoai_nguong, gia_m2_ngoai_nguong, ppm2_IQR, ppm2_IQR_theo_quan"
+3044,https://phongtro123.com/cho-sinh-vien-nam-thue-1-phong-ngu-pr619638.html,1500000.0,180.0,Bạch Mai,Hai Bà Trưng,1,1,0,0,8333.333333333334,4,"gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR, ppm2_IQR_theo_quan"
+3146,https://phongtro123.com/co-phong-tro-cho-sinh-vien-nu-thue-pr611294.html,3000000.0,0.0,Nghĩa Đô,Cầu Giấy,0,0,0,0,inf,4,"area_ngoai_nguong, gia_m2_ngoai_nguong, ppm2_IQR, ppm2_IQR_theo_quan"
+3061,https://phongtro123.com/cho-thue-tang-1-mat-pho-hong-tien-long-bien-dang-kinh-doanh-pr618695.html,10000000.0,30.0,Bồ Đề,Long Biên,0,0,0,0,333333.3333333333,4,"price_4sigma, ppm2_IQR, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+4261,https://phongtro123.com/cho-thue-homestay-full-tien-ich-pr310751.html,1350000.0,240.0,Nghĩa Đô,Cầu Giấy,0,1,1,1,5625.0,4,"gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR, ppm2_IQR_theo_quan"
+4127,https://phongtro123.com/cho-thue-tang-4-nha-26-nguyen-khanh-toan-pr315448.html,15000000.0,50.0,Nghĩa Đô,Cầu Giấy,0,0,0,0,300000.0,4,"price_4sigma, ppm2_IQR, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+2370,https://phongtro123.com/cho-thue-phong-tu-dien-tich-20-30-m2-pr650889.html,15000000.0,30.0,Tây Hồ,Tây Hồ,1,0,0,0,500000.0,4,"price_4sigma, ppm2_IQR, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+647,https://phongtro123.com/goc-nhuong-phong-gap-minh-chuan-bi-hoc-xong-nen-can-pass-lai-phong-gap-pr703912.html,3500000.0,0.0,Vĩnh Hưng,Hoàng Mai,0,1,0,1,inf,4,"area_ngoai_nguong, gia_m2_ngoai_nguong, ppm2_IQR, ppm2_IQR_theo_quan"
+3098,https://phongtro123.com/homestay-ki-tuc-xa-1tr5-1tr6-thang-full-dich-vu-pr615580.html,1600000.0,100.0,Hà Đông,Hà Đông,0,1,1,0,16000.0,4,"gia_m2_ngoai_nguong, area_4sigma, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+2906,https://phongtro123.com/khu-tro-sinh-thai-nhieu-kich-co-nhieu-lua-chon-pr628806.html,1500000.0,350.0,Tây Hồ,Tây Hồ,1,0,0,0,4285.714285714285,4,"area_ngoai_nguong, gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR"
+1598,https://phongtro123.com/cho-thue-phongf-tro-gia-2tr5k-pr678914.html,2500000.0,231.0,Tây Tựu,Bắc Từ Liêm,0,0,0,0,10822.510822510823,3,"gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR_theo_quan"
+3890,https://phongtro123.com/tim-nam-o-ghep-du-do-free-dien-nuoc-275-nguyen-trai-pr307423.html,1499000.0,130.0,Khương Đình,Thanh Xuân,0,1,1,1,11530.76923076923,3,"gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR_theo_quan"
+3,https://phongtro123.com/homestay-cho-sinh-vien-va-nguoi-di-lam-day-la-hinh-thuc-giuong-tang-a-pr707030.html,1400000.0,132.0,Từ Liêm,Nam Từ Liêm,1,1,1,1,10606.060606060606,3,"gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR_theo_quan"
+1067,https://phongtro123.com/phong-studio-full-noi-that-cao-cap-co-thang-may-trung-tam-nguyen-khang-cau-giay-pr694693.html,7800000.0,30.0,Cầu Giấy,Cầu Giấy,0,1,1,1,260000.0,3,"ppm2_IQR, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+2929,https://phongtro123.com/cho-thue-phong-ki-tuc-xa-950k-1-thang-full-dich-vu-pr623668.html,950000.0,35.0,Hà Đông,Hà Đông,0,1,1,1,27142.85714285714,3,"gia_m2_ngoai_nguong, price_IQR_theo_quan, ppm2_IQR_theo_quan"
+3949,https://phongtro123.com/phong-tro-tai-430-tran-cung-co-nhue1-bac-tu-liem-14m2-26m2-pr584274.html,2600000.0,264.0,Nghĩa Đô,Cầu Giấy,0,0,1,1,9848.484848484848,3,"gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR"
+3089,https://phongtro123.com/can-cho-thue-phong-tang-3-4-duong-noi-pho-le-trong-tan-ha-dong-pr616378.html,2400000.0,100.0,Dương Nội,Hà Đông,0,1,1,0,24000.0,3,"gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR_theo_quan"
+4376,https://phongtro123.com/tim-nguoi-o-ghep-khu-nha-o-tap-the-gia-re-pr307682.html,2500000.0,150.0,Thanh Xuân,Thanh Xuân,0,0,0,0,16666.666666666668,3,"gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR_theo_quan"
+3556,https://phongtro123.com/homestay-tron-goi-900k-dong-da-pr592083.html,900000.0,3.0,Kim Liên,Đống Đa,0,1,1,1,300000.0,3,"area_ngoai_nguong, ppm2_IQR, ppm2_IQR_theo_quan"
+4155,https://phongtro123.com/homestay-villa-75-cau-dat-di-bo-chi-5p-co-the-an-kem-trang-tien-va-dao-ho-guom-pr313903.html,1800000.0,100.0,Hồng Hà,Đan Phượng,0,1,0,0,18000.0,3,"gia_m2_ngoai_nguong, area_4sigma, ppm2_IQR_theo_quan"
+1377,https://phongtro123.com/dia-chi-ngo-406-ho-tung-mau-vao-o-duoc-luon-pr685096.html,6000000.0,25.0,Phú Diễn,Bắc Từ Liêm,0,1,1,1,240000.0,2,"price_IQR_theo_quan, ppm2_IQR_theo_quan"
+1184,https://phongtro123.com/cho-thue-chung-cu-mini-moi-tinh-pr690359.html,5000000.0,15.0,Phú Diễn,Bắc Từ Liêm,1,1,1,1,333333.3333333333,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+935,https://phongtro123.com/cho-thue-can-ho-1n1k-tai-khu-vuc-trung-van-pr698256.html,6000000.0,20.0,Đại Mỗ,Nam Từ Liêm,1,1,1,1,300000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+947,https://phongtro123.com/cho-thue-phong-ngo-230-vo-chi-cong-pr697791.html,5000000.0,17.0,Tây Hồ,Tây Hồ,1,1,1,1,294117.64705882355,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+806,https://phongtro123.com/cho-thue-tro-tay-ho-ha-noi-gan-truong-mam-non-cap-2-cap-3-chu-van-an-pr701414.html,3000000.0,10.0,Tây Hồ,Tây Hồ,1,1,0,0,300000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+1037,https://phongtro123.com/nhuong-lai-phong-tro-ngo-16-hoang-cau-ngay-gan-ga-tau-dien-tren-cao-pr695310.html,6500000.0,20.0,Ô Chợ Dừa,Đống Đa,1,1,0,0,325000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+988,https://phongtro123.com/cho-thue-phong-tro-khep-kin-full-do-gan-dh-phenika-pr696204.html,3500000.0,12.0,Yên Nghĩa,Hà Đông,1,1,1,1,291666.6666666667,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+991,https://phongtro123.com/dia-chi-so-2a-ngo-267-hoang-hoa-tham-ba-dinh-ha-noi-pr696805.html,11000000.0,45.0,Ba Đình,Ba Đình,0,1,1,1,244444.44444444444,2,"price_4sigma, price_IQR_theo_quan"
+965,https://phongtro123.com/chinh-chu-cho-thue-phong-can-ho-dich-vu-pr697450.html,5000000.0,17.0,Tây Hồ,Tây Hồ,1,1,1,1,294117.64705882355,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+1600,https://phongtro123.com/cho-thue-phong-tro-gia-re-tai-ha-noi-phu-hop-cho-hs-sv-di-lam-muon-tiet-kiem-1tr3-pr678830.html,1300000.0,60.0,Phú Diễn,Bắc Từ Liêm,0,0,0,0,21666.666666666668,2,"gia_m2_ngoai_nguong, ppm2_IQR_theo_quan"
+1089,https://phongtro123.com/sieu-pham-dep-nhat-gia-re-tai-thanh-xuan-pr694065.html,6200000.0,20.0,Thanh Xuân,Thanh Xuân,0,1,1,1,310000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+4073,https://phongtro123.com/cho-thue-phong-tro-giuong-tang-homestay-ngay-429-thuy-khue-gan-cho-buoi-gia-chi-tu-1tr6-nguoi-thang-bao-dien-nuoc-pr316867.html,1600000.0,120.0,Tây Hồ,Tây Hồ,1,1,1,1,13333.333333333334,2,"gia_m2_ngoai_nguong, area_4sigma"
+4154,https://phongtro123.com/phong-tro-nha-tro-homestay-133-xuan-thuy-cau-giay-pr314943.html,1650000.0,110.0,Cầu Giấy,Cầu Giấy,0,0,0,0,15000.0,2,"gia_m2_ngoai_nguong, area_4sigma"
+4394,https://phongtro123.com/tim-nu-o-ghep-phong-free-sach-dep-pr307268.html,200000.0,20.0,Cầu Giấy,Cầu Giấy,0,0,0,0,10000.0,2,"gia_ngoai_nguong, gia_m2_ngoai_nguong"
+4496,https://phongtro123.com/cho-thue-nha-nguyen-can-4-tang-phan-dinh-giot-ha-dong-pr303789.html,6500000.0,99.0,Hà Đông,Hà Đông,0,0,0,0,65656.56565656565,2,"area_4sigma, price_IQR_theo_quan"
+4420,https://phongtro123.com/homestay-o-ghep-chi-phi-re-o-nguyen-khang-cau-giay-rong-120m2-pr306636.html,1500000.0,120.0,Cầu Giấy,Cầu Giấy,0,0,0,0,12500.0,2,"gia_m2_ngoai_nguong, area_4sigma"
+4188,https://phongtro123.com/co-living-178-thai-ha-homestay-style-cuc-tay-danh-cho-sinh-vien-nguoi-di-lam-pr313905.html,1650000.0,100.0,Kim Liên,Đống Đa,0,1,1,1,16500.0,2,"gia_m2_ngoai_nguong, area_4sigma"
+4161,https://phongtro123.com/cho-thue-chung-cu-mini-moi-xay-xong-pr314856.html,4500000.0,260.0,Nghĩa Đô,Cầu Giấy,0,0,0,0,17307.69230769231,2,"gia_m2_ngoai_nguong, area_4sigma"
+4156,https://phongtro123.com/phong-tro-nha-tro-homestay-178-thai-ha-nga-tu-so-dong-da-ha-noi-pr314278.html,1650000.0,100.0,Láng,Đống Đa,0,1,1,1,16500.0,2,"gia_m2_ngoai_nguong, area_4sigma"
+3058,https://phongtro123.com/cho-thue-khach-san-o-theo-thang-tai-ngo-dai-dong-kham-thien-dong-da-ha-noi-pr619435.html,4000000.0,14.0,Văn Miếu - Quốc Tử Giám,Đống Đa,0,0,0,0,285714.28571428574,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+3054,https://phongtro123.com/cho-thue-phong-trong-can-ho-chung-cu-cao-cap-day-du-noi-that-17m2-gia-6-trieu-pr619661.html,6000000.0,17.0,Tây Hồ,Tây Hồ,1,1,1,1,352941.17647058825,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+3645,https://phongtro123.com/nha-tro-can-ho-mini-khep-kin-cach-vien-san-trung-uong-100m-cach-vien-viet-duc-30m-pr586673.html,6900000.0,20.0,Hoàn Kiếm,Hoàn Kiếm,1,1,0,0,345000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+3233,https://phongtro123.com/chinh-chu-cho-thue-phong-khep-kin-full-do-gan-benh-vien-phu-san-trung-uong-pr592527.html,6500000.0,20.0,Hoàn Kiếm,Hoàn Kiếm,1,0,0,0,325000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+3258,https://phongtro123.com/cho-thue-homestay-tai-chung-cu-bao-cong-an-nhan-dan-noi-that-xin-full-do-gia-1-5-trieu-nguoi-thang-pr600102.html,1500000.0,100.0,Vĩnh Hưng,Hoàng Mai,0,1,1,1,15000.0,2,"gia_m2_ngoai_nguong, area_4sigma"
+3035,https://phongtro123.com/cho-thue-phong-tro-cao-cap-tai-dai-la-pr621170.html,5500000.0,18.0,Bạch Mai,Hai Bà Trưng,1,1,1,1,305555.55555555556,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+4545,https://phongtro123.com/phong-tro-thoang-mat-dieu-hoa-nong-lanh-khu-vuc-dong-da-pr302757.html,3000000.0,6.0,Láng,Đống Đa,1,1,1,0,500000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+1995,https://phongtro123.com/cho-thue-phong-tro-cao-cap-khong-gian-song-dang-cap-tai-gan-hoc-vien-hanh-chinh-qg-xuan-la-dh-tc-nh-p-v-dong-pr662922.html,4500000.0,17.0,Xuân Đỉnh,Bắc Từ Liêm,1,1,1,1,264705.8823529412,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+2314,https://phongtro123.com/cho-thue-phong-tro-o-thai-ha-tu-2-8tr-pr652665.html,2800000.0,10.0,Đống Đa,Đống Đa,1,1,1,0,280000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+2374,https://phongtro123.com/cho-thue-homstay-phong-tro-phong-o-ghep-theo-gio-ngay-tuan-thang-pr650719.html,10000000.0,64.0,Vĩnh Hưng,Hoàng Mai,0,1,1,0,156250.0,2,"price_4sigma, price_IQR_theo_quan"
+2427,https://phongtro123.com/co-phong-tro-cho-thue-tai-so-5-to-ngoc-van-dt-80m2-du-nt-cao-cap-gia-10tr-pr650242.html,10000000.0,80.0,Tây Hồ,Tây Hồ,0,1,1,1,125000.0,2,"price_4sigma, price_IQR_theo_quan"
+2618,https://phongtro123.com/cho-thue-phong-tro-studio-greenhome-voi-day-du-tien-nghi-sinh-hoat-gia-6-5-trieu-thang-pr648102.html,6500000.0,25.0,Thanh Xuân,Thanh Xuân,0,0,0,0,260000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+2795,https://phongtro123.com/chi-tu-1-4tr-thang-bao-full-dv-o-210-hoang-quoc-viet-full-do-cao-cap-pr638490.html,1400000.0,110.0,Nghĩa Đô,Cầu Giấy,1,1,1,1,12727.272727272728,2,"gia_m2_ngoai_nguong, area_4sigma"
+2598,https://phongtro123.com/cho-thue-phong-tro-nguyen-can-tai-chuong-my-dtsd-300m2-day-du-tien-nghi-gia-lh-0977168883-pr648562.html,6100000.0,300.0,Xuân Mai,Chương Mỹ,0,0,0,0,20333.333333333332,2,"gia_m2_ngoai_nguong, area_4sigma"
+2548,https://phongtro123.com/chinh-chu-cho-thue-can-ho-mini-tai-ngo-goc-de-hoang-mai-pr649063.html,4500000.0,13.0,Tương Mai,Hoàng Mai,0,1,0,0,346153.8461538461,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+2075,https://phongtro123.com/cho-thue-phong-studio-tai-dong-anh-dt-32m2-full-nt-gan-cc-intracom-gia-5-trieu-thang-pr658963.html,5000000.0,32.0,Vĩnh Thanh,Đông Anh,0,1,1,1,156250.0,2,"price_IQR_theo_quan, ppm2_IQR_theo_quan"
+2063,https://phongtro123.com/tim-nguoi-o-ghep-1-phong-trong-trong-can-cc-3-ngu-2-wc-pr658404.html,4500000.0,126.0,Từ Liêm,Nam Từ Liêm,0,1,1,1,35714.28571428572,2,"area_4sigma, ppm2_IQR_theo_quan"
+3013,https://phongtro123.com/tim-nu-da-di-lam-o-ghep-cung-can-ho-pr622498.html,4000000.0,15.0,Nghĩa Đô,Cầu Giấy,0,0,0,0,266666.6666666667,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+2933,https://phongtro123.com/cho-thue-phong-ccmn-goc-de-hoang-van-thu-hoang-mai-ha-noi-pr626764.html,4000000.0,15.0,Tương Mai,Hoàng Mai,0,1,1,1,266666.6666666667,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+2651,https://phongtro123.com/san-03-phong-full-do-chi-cho-nu-thue-tai-truong-dinh-canh-chung-cu-nam-do-pr647173.html,11500000.0,90.0,Hoàng Mai,Hoàng Mai,0,1,1,1,127777.77777777778,2,"price_4sigma, price_IQR_theo_quan"
+2817,https://phongtro123.com/phong-mini-4-6m2-du-do-ngo-16-hoang-cau-217-de-la-thanh-dong-da-pr636597.html,2300000.0,6.0,Ô Chợ Dừa,Đống Đa,0,1,0,1,383333.3333333333,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+2586,https://phongtro123.com/cho-thue-phong-tro-soc-son-dt-20m2-moi-xay-tieu-chuan-4-sao-gia-7-trieu-thang-pr648715.html,7000000.0,20.0,Kim Anh,Sóc Sơn,1,0,0,0,350000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+3117,https://phongtro123.com/cho-thue-vip-homestay-cach-bach-kinh-xay-100m-di-bo-pr609717.html,1800000.0,100.0,Bạch Mai,Hai Bà Trưng,1,0,0,0,18000.0,2,"gia_m2_ngoai_nguong, area_4sigma"
+3994,https://phongtro123.com/cho-thue-phong-tro-gia-tot-tai-my-dinh-1-pr583125.html,3500000.0,10.0,Từ Liêm,Nam Từ Liêm,1,0,0,0,350000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+750,https://phongtro123.com/chinh-chu-cho-thue-chung-cu-mini-6c-dinh-cong-phong-moi-full-do-pr702338.html,4300000.0,12.0,Định Công,Hoàng Mai,0,1,1,1,358333.3333333333,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+482,https://phongtro123.com/khai-truong-toa-moi-38phong-o-pho-luong-the-vinh-cach-dai-hoc-ha-noi-300-met-di-bo-pr707558.html,4500000.0,17.0,Thanh Xuân,Thanh Xuân,0,1,1,1,264705.8823529412,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+957,https://phongtro123.com/bi-kip-song-chill-voi-homestay-ghep-67-phung-khoang-gia-990k-tiet-kiem-max-level-pr696114.html,990000.0,50.0,Đại Mỗ,Nam Từ Liêm,0,1,0,1,19800.0,2,"gia_m2_ngoai_nguong, ppm2_IQR_theo_quan"
+844,https://phongtro123.com/hot-phong-dep-o-ngay-full-noi-that-dien-4k-so-nuoc-35k-khoi-nhan-xe-dien-pho-nguyen-khang-pr699895.html,5600000.0,20.0,Cầu Giấy,Cầu Giấy,0,1,1,1,280000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+1069,https://phongtro123.com/phong-dep-kim-ma-thang-may-xin-du-do-nuoi-pet-duoc-gan-van-cao-dao-tan-pr694691.html,5500000.0,20.0,Giảng Võ,Ba Đình,0,1,1,1,275000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+1068,https://phongtro123.com/hot-phong-2-gac-xep-sieu-xin-full-noi-that-may-giat-rieng-ngo-63-tran-quoc-vuong-pr694692.html,5200000.0,18.0,Cầu Giấy,Cầu Giấy,0,1,1,1,288888.8888888889,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+1027,https://phongtro123.com/nha-rieng-chu-nha-cho-thue-phong-rieng-khep-kin-15m2-day-du-tien-nghi-tai-doi-can-pr695456.html,4600000.0,15.0,Ba Đình,Ba Đình,1,1,1,1,306666.6666666667,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+736,https://phongtro123.com/cho-thue-phong-60-m2-lam-cua-hang-kho-hang-pr702556.html,10000000.0,60.0,Định Công,Hoàng Mai,0,0,0,0,166666.66666666666,2,"price_4sigma, price_IQR_theo_quan"
+89,https://phongtro123.com/pass-phong-tro-gan-duoc-ha-noi-1-5km-bkx-2-5km-pr714309.html,2500000.0,7.0,Hai Bà Trưng,Hai Bà Trưng,0,1,0,1,357142.85714285716,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+346,https://phongtro123.com/cho-thue-nha-tro-tang-2-ngay-tuyen-duong-minh-khai-pr710094.html,5500000.0,20.0,Bạch Mai,Hai Bà Trưng,1,1,1,1,275000.0,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+323,https://phongtro123.com/cho-thue-phong-tro-tim-nguoi-o-nghep-tai-chung-cu-herizon-87-linh-nam-gia-1tr8-th-pr710645.html,1800000.0,120.0,Vĩnh Tuy,Hai Bà Trưng,0,1,1,1,15000.0,2,"gia_m2_ngoai_nguong, area_4sigma"
+449,https://phongtro123.com/cho-thue-phong-tro-o-dai-linh-trung-van-pr708354.html,2400000.0,9.0,Đại Mỗ,Nam Từ Liêm,0,1,1,0,266666.6666666667,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+653,https://phongtro123.com/phong-full-do-thang-may-bach-mai-pr703820.html,4500000.0,17.0,Bạch Mai,Hai Bà Trưng,1,1,1,1,264705.8823529412,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+322,https://phongtro123.com/cho-thue-phong-tim-nguoi-o-nghep-chung-cu-57-ngo-325-kim-nguu-gia-1tr8-th-pr710648.html,1800000.0,100.0,Bạch Mai,Hai Bà Trưng,0,1,1,1,18000.0,2,"gia_m2_ngoai_nguong, area_4sigma"
+22,https://phongtro123.com/phong-rieng-trong-nha-chung-cu-2-phong-ngu-full-do-pr717042.html,4000000.0,15.0,Đại Mỗ,Nam Từ Liêm,0,1,0,1,266666.6666666667,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+2846,https://phongtro123.com/kim-homestay-kham-pha-khong-gian-song-moi-tai-ha-noi-pr632865.html,1000000.0,40.0,Từ Liêm,Nam Từ Liêm,0,1,1,1,25000.0,2,"gia_m2_ngoai_nguong, ppm2_IQR_theo_quan"
+3019,https://phongtro123.com/phong-tro-18m2-truong-dinh-hai-ba-trung-pr611740.html,5000000.0,18.0,Phù Đổng,Gia Lâm,1,1,1,1,277777.77777777775,2,"ppm2_IQR, ppm2_IQR_theo_quan"
+1710,https://phongtro123.com/studio-sieu-dep-ngo-176-doi-can-vao-o-luon-pr675218.html,8700000.0,40.0,Ba Đình,Ba Đình,0,1,0,1,217500.0,1,price_IQR_theo_quan
+1676,https://phongtro123.com/khai-truong-nha-moi-mien-phi-tien-nha-thang-03-pr676430.html,5500000.0,20.0,Kim Liên,Đống Đa,0,1,1,1,275000.0,1,ppm2_IQR
+1640,https://phongtro123.com/cho-thue-phong-dep-nguyen-van-tuyet-dong-da-pr676967.html,8199999.0,38.0,Đống Đa,Đống Đa,0,1,1,1,215789.44736842104,1,price_IQR_theo_quan
+1709,https://phongtro123.com/1-ngu-1-khach-ngo-155-cau-giay-sieu-vip-pr675346.html,8700000.0,65.0,Nghĩa Đô,Cầu Giấy,0,1,0,1,133846.15384615384,1,price_IQR_theo_quan
+1678,https://phongtro123.com/chinh-chu-cho-thue-phong-50m2-day-du-noi-that-dien-nuoc-gia-dan-pr676383.html,6500000.0,50.0,Phù Đổng,Gia Lâm,0,1,0,1,130000.0,1,price_IQR_theo_quan
+1589,https://phongtro123.com/chinh-chu-cho-thue-phong-tai-tt-bo-y-te-so-5-pho-quang-trung-pr679302.html,7500000.0,35.0,Cửa Nam,Hoàn Kiếm,1,1,0,1,214285.7142857143,1,price_IQR_theo_quan
+1441,https://phongtro123.com/tim-ban-nu-thue-01-phong-ngu-thuong-trong-can-3n-2vs-pr683432.html,6000000.0,100.0,Lạc Phượng,Nam từ liêm,0,1,0,1,60000.0,1,area_4sigma
+1456,https://phongtro123.com/tim-nam-o-tro-cung-nha-chung-cu-pr683058.html,2000000.0,70.0,Xuân Đỉnh,Bắc Từ Liêm,0,1,0,0,28571.428571428572,1,gia_m2_ngoai_nguong
+1540,https://phongtro123.com/cho-thue-can-ho-mini-1-phong-ngu-1-phong-khach-dep-tien-nghi-pr680513.html,6800000.0,45.0,Dương Nội,Hà Đông,1,1,0,1,151111.11111111112,1,price_IQR_theo_quan
+1493,https://phongtro123.com/chinh-chu-cho-thue-nha-phong-tro-tai-khu-vuc-le-mat-viet-hung-long-bien-pr682007.html,3000000.0,15.0,Việt Hưng,Long Biên,1,1,1,1,200000.0,1,ppm2_IQR_theo_quan
+1238,https://phongtro123.com/nha-tro-kim-giang-di-bo-ra-dh-thang-long-pr688834.html,2900000.0,12.0,Định Công,Hoàng Mai,0,1,1,1,241666.66666666666,1,ppm2_IQR_theo_quan
+1274,https://phongtro123.com/cho-thue-nha-ngo-82-yen-lang-61m-3n2vs-pr687821.html,9000000.0,61.0,Đống Đa,Đống Đa,0,1,1,1,147540.9836065574,1,price_IQR_theo_quan
+1358,https://phongtro123.com/2n1k-ben-ngo-116-mieu-dam-nam-tu-liem-pr685712.html,6300000.0,50.0,Từ Liêm,Nam Từ Liêm,0,1,1,0,126000.0,1,price_IQR_theo_quan
+1367,https://phongtro123.com/cho-thue-can-ho-dich-vu-vskk-co-thang-may-pr685461.html,4000000.0,18.0,Hoàng Mai,Hoàng Mai,1,1,0,1,222222.22222222222,1,ppm2_IQR_theo_quan
+1101,https://phongtro123.com/cho-thue-phong-tro-doi-dien-phenika-cach-600m-gia-chi-tu-3tr7-mung-10-11-nhan-phong-pr693230.html,3700000.0,15.0,Dương Nội,Hà Đông,1,1,1,1,246666.66666666666,1,ppm2_IQR_theo_quan
+1090,https://phongtro123.com/sieu-pham-nha-tro-tai-ngo-290-xuan-dinh-bac-tu-liem-pr694060.html,5000000.0,20.0,Xuân Đỉnh,Bắc Từ Liêm,0,1,1,1,250000.0,1,ppm2_IQR_theo_quan
+1125,https://phongtro123.com/nha-tro-moi-toanh-o-ngo-242-pho-thuy-linh-2-pr692230.html,3500000.0,16.0,Bát Tràng,Gia Lâm,0,1,0,1,218750.0,1,ppm2_IQR_theo_quan
+1173,https://phongtro123.com/cho-thue-nha-tro-homestay-ktx-o-ghep-4-6-10-nguoi-1-phong-gia-chi-tu-1-200k-1-600k-1-thang-pr682245.html,1650000.0,60.0,Nghĩa Đô,Cầu Giấy,1,1,1,1,27500.0,1,gia_m2_ngoai_nguong
+1218,https://phongtro123.com/cho-thue-phong-tro-kdt-duong-noi-dien-tich-60m2-full-do-vao-o-ngay-pr689550.html,6000000.0,60.0,Dương Nội,Hà Đông,1,1,1,1,100000.0,1,price_IQR_theo_quan
+1607,https://phongtro123.com/cho-thue-can-ho-mini-thanh-xuan-luong-the-vinh-ha-noi-pr678626.html,7500000.0,60.0,Thanh Xuân,Thanh Xuân,1,1,0,1,125000.0,1,price_IQR_theo_quan
+1576,https://phongtro123.com/n2-mipec-kien-hung-gac-xep-full-noi-that-ngo-thoang-oto-do-cua-2-pr679625.html,5200000.0,30.0,Kiến Hưng,Hà Đông,0,1,0,1,173333.33333333334,1,price_IQR_theo_quan
+886,https://phongtro123.com/phong-tro-cho-sinh-vien-nguoi-di-lam-chi-viec-sach-va-ly-vao-o-luon-pr699447.html,5900000.0,40.0,Xuân Đỉnh,Bắc Từ Liêm,0,1,0,1,147500.0,1,price_IQR_theo_quan
+1036,https://phongtro123.com/dia-chi-d49-12-khu-d-geleximco-duong-noi-ha-dong-trong-201-dien-tich-30m2-pr695326.html,5200000.0,30.0,Dương Nội,Hà Đông,0,1,1,1,173333.33333333334,1,price_IQR_theo_quan
+1013,https://phongtro123.com/chinh-chu-cho-thue-ca-nha-van-phong-ho-gia-dinh-pr695806.html,6500000.0,52.0,Phú Diễn,Bắc Từ Liêm,0,1,1,1,125000.0,1,price_IQR_theo_quan
+961,https://phongtro123.com/cho-thue-phong-rong-sang-sach-an-ninh-24-7-pr697518.html,6200000.0,30.0,Từ Liêm,Nam Từ Liêm,0,1,1,0,206666.66666666666,1,price_IQR_theo_quan
+1066,https://phongtro123.com/phong-studio-full-noi-that-thang-may-xin-4tr5-thang-trung-tam-my-dinh-pr694694.html,4500000.0,18.0,Từ Liêm,Nam Từ Liêm,0,1,1,1,250000.0,1,ppm2_IQR_theo_quan
+1053,https://phongtro123.com/phong-tro-full-noi-that-phu-hop-hoc-sinh-sinh-vien-pr695045.html,7000000.0,35.0,Bạch Mai,Hai Bà Trưng,1,1,0,1,200000.0,1,price_IQR_theo_quan
+1070,https://phongtro123.com/phong-tro-cao-cap-gia-re-co-thang-may-full-noi-that-trung-tam-dong-da-pr694690.html,4900000.0,18.0,Đống Đa,Đống Đa,0,1,1,1,272222.22222222225,1,ppm2_IQR
+1081,https://phongtro123.com/cho-thue-1-phong-master-khep-kin-trong-can-ho-full-noi-that-o-tu-thang-11-pr694571.html,5800000.0,30.0,Đông Ngạc,Bắc Từ Liêm,1,1,1,1,193333.33333333334,1,price_IQR_theo_quan
+1084,https://phongtro123.com/phong-cho-thue-gan-dhtnmt-y-te-tue-tinh-pr694414.html,5800000.0,50.0,Phú Diễn,Bắc Từ Liêm,0,1,1,1,116000.0,1,price_IQR_theo_quan
+819,https://phongtro123.com/nha-moi-nguyen-can-4-tang-co-5-phong-2-mat-thoang-o-to-do-truoc-cua-pr701089.html,8000000.0,48.0,An Khánh,Hoài Đức,1,0,0,0,166666.66666666666,1,price_IQR_theo_quan
+885,https://phongtro123.com/phong-45m2-noi-that-co-ban-khu-doc-bun-2-ha-dong-pr699491.html,5500000.0,45.0,Hà Đông,Hà Đông,0,1,1,0,122222.22222222222,1,price_IQR_theo_quan
+853,https://phongtro123.com/chung-cu-mini-moi-hoan-thien-moi-100-pr699530.html,6000000.0,32.0,Tây Tựu,Bắc Từ Liêm,0,1,1,1,187500.0,1,price_IQR_theo_quan
+825,https://phongtro123.com/cho-thue-tang-1-nha-50m2-tai-mo-lao-ha-dong-pr698032.html,6000000.0,50.0,Hà Đông,Hà Đông,0,0,0,1,120000.0,1,price_IQR_theo_quan
+929,https://phongtro123.com/cho-thue-can-ho-mini-thiet-ke-hien-dai-toi-uu-hoa-khong-gian-2-pr698298.html,4000000.0,17.0,Đông Ngạc,Bắc Từ Liêm,0,1,0,1,235294.11764705883,1,ppm2_IQR_theo_quan
+921,https://phongtro123.com/chinh-chu-cho-thue-can-ho-studio-moi-xay-xong-tai-tu-lien-au-co-tay-ho-2-pr698614.html,7000000.0,33.0,Hồng Hà,Đan Phượng,1,1,1,1,212121.21212121213,1,price_IQR_theo_quan
+914,https://phongtro123.com/full-do-noi-that-may-giat-say-rieng-moi-phong-co-ham-de-xe-pr698843.html,6000000.0,34.0,Phú Diễn,Bắc Từ Liêm,0,1,1,1,176470.58823529413,1,price_IQR_theo_quan
+946,https://phongtro123.com/ccmn-cao-cap-ho-den-lu-minh-khai-cach-bkx-2-5km-timecity-chi-1-5km-30m2-full-noi-that-pr697822.html,5900000.0,30.0,Tương Mai,Hoàng Mai,0,1,1,1,196666.66666666666,1,price_IQR_theo_quan
+650,https://phongtro123.com/chinh-chu-cho-thue-phong-studio-full-do-moi-tinh-tai-ngo-61-van-phuc-ha-dong-pr703074.html,7800000.0,40.0,Hà Đông,Hà Đông,0,1,0,1,195000.0,1,price_IQR_theo_quan
+649,https://phongtro123.com/chi-6-8tr-mat-bang-vua-o-vua-kinh-doanh-lo-goc-hiem-tai-van-phuc-ha-dong-pr703342.html,6800000.0,30.0,Hà Đông,Hà Đông,0,1,1,0,226666.66666666666,1,price_IQR_theo_quan
+400,https://phongtro123.com/he-thong-tro-homestay-ktx-ngo-82-tran-cung-phong-4-6-nguoi-gia-1-650tr-thang-dien-nuoc-gia-dan-pr683877.html,1750000.0,80.0,Nghĩa Đô,Cầu Giấy,0,1,1,1,21875.0,1,gia_m2_ngoai_nguong
+660,https://phongtro123.com/1n1k-50m2-sieu-rong-full-do-ban-cong-lon-goc-de-pr703164.html,7500000.0,50.0,Bạch Mai,Hai Bà Trưng,1,1,1,1,150000.0,1,price_IQR_theo_quan
+693,https://phongtro123.com/chu-nha-cho-thue-can-ho-1-ngu-1-khach-du-noi-that-vao-o-luon-pr703353.html,9000000.0,50.0,Tây Hồ,Tây Hồ,0,1,0,1,180000.0,1,price_IQR_theo_quan
+663,https://phongtro123.com/cho-thue-gap-phong-tro-602-bach-dang-4-5-trieu-20m2-day-du-tien-nghi-pr703699.html,4500000.0,20.0,Hồng Hà,Đan Phượng,0,1,1,1,225000.0,1,ppm2_IQR_theo_quan
+771,https://phongtro123.com/cho-thue-nha-tro-30m2-5-2-trieu-tai-pho-van-phuc-ha-dong-gia-tot-pr702025.html,5200000.0,30.0,Hà Đông,Hà Đông,0,1,0,1,173333.33333333334,1,price_IQR_theo_quan
+772,https://phongtro123.com/chien-thang-studio-30m2-full-do-ngay-cho-trieu-khuc-oto-do-cua-pr702022.html,5800000.0,30.0,Hà Đông,Hà Đông,0,1,0,1,193333.33333333334,1,price_IQR_theo_quan
+113,https://phongtro123.com/cho-thue-phong-tro-28m2-gan-ben-xe-my-dinh-gan-dai-hoc-thuong-mai-pr706458.html,8500000.0,55.0,Từ Liêm,Nam Từ Liêm,1,1,1,0,154545.45454545456,1,price_IQR_theo_quan
+51,https://phongtro123.com/cho-thue-3-tang-doc-lap-tang-3-rong-60m2-2pn-day-du-noi-that-gio-tu-do-pr716425.html,6500000.0,60.0,Bạch Mai,Hai Bà Trưng,0,1,0,1,108333.33333333333,1,price_IQR_theo_quan
+205,https://phongtro123.com/cc-cho-thue-phong-tro-danh-cho-sinh-vien-khep-kin-15m2-le-duan-ba-dinh-dien-nuoc-gia-nha-nuoc-pr712465.html,4000000.0,15.0,Ba Đình,Ba Đình,1,1,1,1,266666.6666666667,1,ppm2_IQR
+44,https://phongtro123.com/cho-thue-phong-dep-nha-moi-sach-se-gio-giac-tu-do-pr716567.html,5400000.0,20.0,Ô Chợ Dừa,Đống Đa,0,1,1,1,270000.0,1,ppm2_IQR
+518,https://phongtro123.com/studio-moi-toanh-o-phu-dien-o-ngay-full-do-mai-doooooooooo-pr706805.html,4000000.0,16.0,Phú Diễn,Bắc Từ Liêm,0,1,1,1,250000.0,1,ppm2_IQR_theo_quan
+1138,https://phongtro123.com/cho-thue-phong-gan-van-mieu-ga-ha-noi-pr691834.html,9000000.0,40.0,Văn Miếu - Quốc Tử Giám,Đống Đa,0,1,1,1,225000.0,1,price_IQR_theo_quan
+1168,https://phongtro123.com/cho-thue-phong-tro-vua-o-vua-kinh-doanh-duoc-pr690701.html,4000000.0,16.0,Hai Bà Trưng,Hai Bà Trưng,1,1,1,0,250000.0,1,ppm2_IQR_theo_quan
+2121,https://phongtro123.com/cho-thue-phong-tro-view-ho-bo-de-long-bien-full-nt-co-dh-nl-gia-4-2-trieu-thang-pr658364.html,4200000.0,20.0,Bồ Đề,Long Biên,0,1,1,1,210000.0,1,ppm2_IQR_theo_quan
+1984,https://phongtro123.com/cho-thue-ky-tuc-xa-sleep-box-cho-sinh-vien-nguoi-di-lam-o-hoang-mai-ha-noi-pr663238.html,1500000.0,57.0,Định Công,Hoàng Mai,0,0,0,0,26315.78947368421,1,gia_m2_ngoai_nguong
+1969,https://phongtro123.com/tim-ban-o-ghep-homestay-48-ng-van-loc-ha-dong-pr661523.html,1600000.0,20.0,Hà Đông,Hà Đông,0,1,0,0,80000.0,1,price_IQR_theo_quan
+1945,https://phongtro123.com/chung-cu-ho-guom-plaza-1tr7-bao-dnc-homestay-o-ghep-pr649915.html,1700000.0,25.0,Hà Đông,Hà Đông,0,1,0,1,68000.0,1,price_IQR_theo_quan
+2019,https://phongtro123.com/cho-thue-nha-duong-noi-ha-dong-pr662277.html,5500000.0,50.0,Dương Nội,Hà Đông,0,0,0,0,110000.0,1,price_IQR_theo_quan
+1863,https://phongtro123.com/homestay-nha-dep-thang-may-112-to-huu-ha-dong-1tr550k-bao-dnc-pr668387.html,1500000.0,25.0,Hà Đông,Hà Đông,0,1,1,1,60000.0,1,price_IQR_theo_quan
+1717,https://phongtro123.com/can-ho-studio-moi-full-noi-that-116-mieu-dam-me-tri-pr675358.html,4950000.0,20.0,Từ Liêm,Nam Từ Liêm,0,1,1,1,247500.0,1,ppm2_IQR_theo_quan
+1857,https://phongtro123.com/cho-thue-2-phong-ngu-trong-chung-cu-3-phong-ngu-pr668524.html,8000000.0,87.0,Vĩnh Hưng,Hoàng Mai,0,0,0,0,91954.02298850575,1,price_IQR_theo_quan
+1802,https://phongtro123.com/1n1k-dep-rong-sieu-re-sofa-be-duoc-thanh-giuong-2n1k-ban-cong-rong-thoang-anh-sang-tu-nhien-pr671477.html,6000000.0,45.0,Sơn Đồng,Hoài Đức,0,1,0,1,133333.33333333334,1,price_IQR_theo_quan
+3027,https://phongtro123.com/phong-cho-thue-60m2-tang-2-o-tran-dien-dinh-cong-cho-nguoi-di-lam-hoac-van-phong-pr621580.html,7000000.0,60.0,Định Công,Hoàng Mai,0,0,0,0,116666.66666666667,1,price_IQR_theo_quan
+3004,https://phongtro123.com/cho-thue-3-phong-tang-3-tong-dien-tich-100m2-pr623257.html,5000000.0,100.0,Lĩnh Nam,Hoàng Mai,0,1,1,1,50000.0,1,area_4sigma
+2965,https://phongtro123.com/tingtong-ccmn-gan-nga-tu-so-full-noi-that-go-cao-cap-pr623761.html,6950000.0,32.0,Khương Đình,Thanh Xuân,0,0,0,1,217187.5,1,price_IQR_theo_quan
+2974,https://phongtro123.com/chinh-chu-cho-thue-phong-tro-ky-tuc-xa-day-du-tien-nghi-tai-le-thanh-nghi-hai-ba-trung-ha-noi-pr621308.html,1579000.0,70.0,Bạch Mai,Hai Bà Trưng,0,1,1,1,22557.14285714286,1,gia_m2_ngoai_nguong
+2958,https://phongtro123.com/tingtong-co-so-89-ngay-265-xuan-dinh-dang-phong-1k1n-full-noi-that-ban-cong-pr624800.html,6050000.0,45.0,Xuân Đỉnh,Bắc Từ Liêm,0,0,0,1,134444.44444444444,1,price_IQR_theo_quan
+2831,https://phongtro123.com/cho-thue-ca-nha-khu-bach-mai-hong-mai-sieu-re-sieu-dep-pr634848.html,8000000.0,59.0,Bạch Mai,Hai Bà Trưng,1,0,0,0,135593.22033898305,1,price_IQR_theo_quan
+2885,https://phongtro123.com/phong-tro-khep-kin-du-do-mai-dich-can-cho-thue-luon-2-pr630194.html,3500000.0,14.0,Phú Diễn,Bắc Từ Liêm,0,1,1,1,250000.0,1,ppm2_IQR_theo_quan
+2920,https://phongtro123.com/cuc-pham-homestay-chi-de-gia-sinh-vien-1-3-trieu-nguoi-full-do-pr611937.html,1300000.0,50.0,Nghĩa Đô,Cầu Giấy,1,1,1,1,26000.0,1,gia_m2_ngoai_nguong
+2872,https://phongtro123.com/cho-thue-hop-ngu-gia-1-6-trieu-bao-tron-goi-moi-chi-phi-du-het-do-chi-viec-den-o-tai-pho-vo-thi-sau-pr630495.html,1600000.0,60.0,Bạch Mai,Hai Bà Trưng,0,1,1,1,26666.666666666668,1,gia_m2_ngoai_nguong
+2584,https://phongtro123.com/co-3-phong-tro-cho-thue-tai-bac-thuong-soc-son-dt-50m2-day-du-tien-ich-gia-chi-tu-1-trieu-thang-pr648719.html,1000000.0,50.0,Nội Bài,Sóc Sơn,1,0,0,0,20000.0,1,gia_m2_ngoai_nguong
+2521,https://phongtro123.com/phong-tro-studio-moi-xay-tai-hong-ha-hoan-kiem-dt-30m2-gia-chi-tu-4-5-trieu-thang-pr649227.html,5700000.0,32.0,Hồng Hà,Đan Phượng,0,1,1,1,178125.0,1,price_IQR_theo_quan
+2550,https://phongtro123.com/cho-thue-nha-tro-khu-tap-the-z153-thi-tran-dong-anh-pr649000.html,1900000.0,75.0,Đông Anh,Đông Anh,1,0,0,0,25333.333333333332,1,gia_m2_ngoai_nguong
+2610,https://phongtro123.com/cho-thue-phong-tro-duc-dien-bac-tu-liem-full-nt-nhu-hinh-gia-4-trieu-thang-bao-dien-nuoc-pr648336.html,4000000.0,18.0,Phú Diễn,Bắc Từ Liêm,0,0,0,1,222222.22222222222,1,ppm2_IQR_theo_quan
+2617,https://phongtro123.com/cho-thue-phong-tro-ban-cong-thoang-tai-bui-xuong-trach-dt-45m2-gia-7-trieu-thang-pr648193.html,7000000.0,45.0,Khương Đình,Thanh Xuân,0,0,0,1,155555.55555555556,1,price_IQR_theo_quan
+2674,https://phongtro123.com/phong-tro-gia-re-tai-ktt-cong-an-ha-dong-ha-noi-pr646675.html,1200000.0,10.0,Kiến Hưng,Hà Đông,1,1,0,0,120000.0,1,price_IQR_theo_quan
+2763,https://phongtro123.com/cho-thue-homestay-phong-tro-full-tien-ich-chi-1tr6-trung-tam-q-thanh-xuan-pr639685.html,1500000.0,60.0,Thanh Xuân,Thanh Xuân,0,1,1,1,25000.0,1,gia_m2_ngoai_nguong
+2603,https://phongtro123.com/cho-thue-nha-tro-nguyen-can-tai-chuong-my-dt-88m2-mt-6m-4-tang-gia-chi-tu-10-5-trieu-thang-pr648420.html,10500000.0,88.0,Xuân Mai,Chương Mỹ,0,0,0,0,119318.18181818182,1,price_4sigma
+2067,https://phongtro123.com/cho-thue-phong-gac-xep-studio-ngo-74-kim-nguu-hai-ba-trung-cach-mat-pho-20m-full-noi-that-chi-viec-xach-vali-vao-o-pr659568.html,5800000.0,25.0,Bạch Mai,Hai Bà Trưng,1,1,1,1,232000.0,1,price_IQR_theo_quan
+2020,https://phongtro123.com/cho-thue-phong-o-dep-tai-can-ho-shophouse-tqs-nguyen-van-loc-mo-lao-ha-dong-hn-pr662276.html,9000000.0,80.0,Hà Đông,Hà Đông,0,0,0,0,112500.0,1,price_IQR_theo_quan
+2032,https://phongtro123.com/goc-nhuong-phong-gap-don-vao-ngay-2-pr661572.html,5500000.0,22.0,Phú Diễn,Bắc Từ Liêm,0,1,1,1,250000.0,1,ppm2_IQR_theo_quan
+2291,https://phongtro123.com/o-ghep-chung-cu-fodacon-12-tran-phu-ha-dong-doi-dien-hoc-vien-an-ninh-1tr6-bao-dnc-pr653378.html,1600000.0,25.0,Hà Đông,Hà Đông,0,1,1,1,64000.0,1,price_IQR_theo_quan
+2220,https://phongtro123.com/cccc-3pn-tim-roomate-sieu-chill-pr656888.html,5000000.0,20.0,Tây Mỗ,Nam Từ Liêm,0,0,0,0,250000.0,1,ppm2_IQR_theo_quan
+2177,https://phongtro123.com/cho-thue-phong-tro-521-truong-dinh-dt-30m2-full-nt-co-gac-xep-gia-tl-chinh-chu-pr657699.html,5700000.0,30.0,Phù Đổng,Gia Lâm,0,0,0,1,190000.0,1,price_IQR_theo_quan
+2122,https://phongtro123.com/phong-tro-full-nt-cho-thue-tai-ngoc-lam-co-thang-may-gia-5-trieu-thang-pr658363.html,5000000.0,20.0,Bồ Đề,Long Biên,0,1,1,0,250000.0,1,ppm2_IQR_theo_quan
+2357,https://phongtro123.com/cho-nhom-thue-can-ho-cc-2pn-100m2-toa-chung-cu-15t2-minh-khai-so-20-tam-trinh-canh-toa-nha-vtc-pr650801.html,6300000.0,70.0,Vĩnh Tuy,Hai Bà Trưng,0,1,1,1,90000.0,1,price_IQR_theo_quan
+2383,https://phongtro123.com/o-ghep-full-do-bao-dnc-48-ng-van-loc-kdt-mo-lao1tr7-pr650564.html,1500000.0,25.0,Hà Đông,Hà Đông,0,0,0,0,60000.0,1,price_IQR_theo_quan
+2463,https://phongtro123.com/phong-tro-cho-thue-tai-nhue-giang-nha-cap-4-dt-86m2-full-nt-gia-2-trieu-thang-pr649800.html,2000000.0,86.0,Thường Tín,Thường Tín,0,0,0,0,23255.81395348837,1,gia_m2_ngoai_nguong
+2466,https://phongtro123.com/chinh-chu-cho-thue-phong-tro-tai-ha-mo-dt-70m2-nha-3pn-du-nt-gia-2-trieu-pr649791.html,2000000.0,70.0,Ô Diên,Đan Phượng,1,0,1,0,28571.428571428572,1,gia_m2_ngoai_nguong
+2467,https://phongtro123.com/cho-thue-phong-tro-phu-xuyen-dt-110m2-vi-tri-dep-tien-nghi-du-gia-4-5-trieu-pr649785.html,4500000.0,110.0,Đại Xuyên,Phú Xuyên,0,0,0,0,40909.09090909091,1,area_4sigma
+2498,https://phongtro123.com/co-phong-tro-cho-thue-tai-tay-ho-1k1n-40m2-studio-30m2-full-nt-view-ho-tuyet-dep-pr649402.html,5500000.0,30.0,Hồng Hà,Đan Phượng,0,1,1,1,183333.33333333334,1,price_IQR_theo_quan
+2510,https://phongtro123.com/cho-thue-phong-tro-tai-can-ho-binh-minh-garden-long-bien-dt-80m2-du-nt-gia-8-trieu-thang-pr649368.html,8000000.0,80.0,Việt Hưng,Long Biên,0,1,1,0,100000.0,1,price_IQR_theo_quan
+2517,https://phongtro123.com/cho-thue-phong-tro-giuong-tang-tron-goi-free-dien-nuoc-internet-ngay-sau-keangnam-pr315676.html,1400000.0,90.0,Cầu Giấy,Cầu Giấy,0,1,0,1,15555.555555555555,1,gia_m2_ngoai_nguong
+3839,https://phongtro123.com/tim-nguoi-o-ghep-trong-can-ho-gold-tower-chung-cu-3-ngu-rong-rai-mat-duong-nguyen-trai-pr587186.html,5000000.0,109.0,Thanh Xuân,Thanh Xuân,0,1,0,0,45871.55963302752,1,area_4sigma
+3807,https://phongtro123.com/cho-thue-nha-cap-bon-gia-re-khu-vuc-an-ninh-pr588270.html,1500000.0,18.0,Hà Đông,Hà Đông,0,0,0,0,83333.33333333333,1,price_IQR_theo_quan
+3716,https://phongtro123.com/nha-tro-binh-dan-cach-vien-phu-san-trung-uong-200m-vien-viet-duc-220m-vien-tim-ha-noi-150-m-pr589663.html,4000000.0,15.0,Cửa Nam,Hoàn Kiếm,0,0,0,0,266666.6666666667,1,ppm2_IQR
+3637,https://phongtro123.com/cho-thue-phong-tro-duong-nguyen-van-giap-nam-tu-liem-pr590476.html,800000.0,15.0,Từ Liêm,Nam Từ Liêm,0,0,0,0,53333.333333333336,1,price_IQR_theo_quan
+3421,https://phongtro123.com/cho-thue-phong-tang-2-tang-3-gia-1tr500n-pr595121.html,1500000.0,17.0,Hà Đông,Hà Đông,0,1,1,0,88235.29411764706,1,price_IQR_theo_quan
+3565,https://phongtro123.com/cho-thue-1-phong-tang-1-va-2-phong-tang-3-pr591880.html,6000000.0,50.0,Hà Đông,Hà Đông,1,0,0,0,120000.0,1,price_IQR_theo_quan
+3346,https://phongtro123.com/phong-tro-gia-re-di-dau-cung-gan-day-pr596274.html,1500000.0,20.0,Hà Đông,Hà Đông,0,1,1,0,75000.0,1,price_IQR_theo_quan
+3352,https://phongtro123.com/cho-thue-phong-tro-moi-tinh-tai-mo-lao-ha-dong-pr596161.html,3700000.0,15.25,Hà Đông,Hà Đông,0,1,0,1,242622.95081967214,1,ppm2_IQR_theo_quan
+3172,https://phongtro123.com/cho-thue-chung-cu-mini-doan-ke-thien-pr607781.html,5000000.0,20.0,Phú Diễn,Bắc Từ Liêm,0,1,1,0,250000.0,1,ppm2_IQR_theo_quan
+3279,https://phongtro123.com/cho-thue-nha-tang-1-2-nguyen-an-ninh-pr598702.html,6000000.0,50.0,Thượng Cát,Bắc Từ Liêm,0,0,0,0,120000.0,1,price_IQR_theo_quan
+3328,https://phongtro123.com/cho-thue-phong-gia-re-nha-day-phu-hop-nguoi-lao-dong-pr596705.html,800000.0,12.0,Hà Đông,Hà Đông,0,0,1,0,66666.66666666667,1,price_IQR_theo_quan
+3062,https://phongtro123.com/chi-tu-900k-co-ngay-phong-xin-voi-4-cs-moi-toanh-hai-ba-trung-dong-da-ba-dinh-ha-noi-pr618401.html,900000.0,59.0,Bạch Mai,Hai Bà Trưng,0,1,0,1,15254.237288135593,1,gia_m2_ngoai_nguong
+3068,https://phongtro123.com/tim-nguoi-o-ghep-sinh-vien-nguoi-di-lam-pr617852.html,3000000.0,90.0,Hà Đông,Hà Đông,0,0,0,0,33333.333333333336,1,ppm2_IQR_theo_quan
+3079,https://phongtro123.com/cho-thue-ccmn-khu-vuc-kim-ma-ba-dinh-pr616969.html,8000000.0,40.0,Giảng Võ,Ba Đình,0,1,1,1,200000.0,1,price_IQR_theo_quan
+3118,https://phongtro123.com/cho-thue-phong-tro-tai-ho-tay-full-do-khong-chung-chu-pr614264.html,6000000.0,35.0,Hồng Hà,Đan Phượng,0,0,0,0,171428.57142857142,1,price_IQR_theo_quan
+3135,https://phongtro123.com/cho-thue-phong-tai-can-ho-chung-cu-cao-cap-3pn-2vs-pr612802.html,4500000.0,130.0,Thanh Xuân,Thanh Xuân,0,1,1,1,34615.38461538462,1,area_4sigma
+3042,https://phongtro123.com/phong-tro-ky-tuc-xa-day-du-tien-nghi-tai-le-thanh-nghi-hai-ba-trung-ha-noi-pr620653.html,1700000.0,70.0,Bạch Mai,Hai Bà Trưng,0,1,1,1,24285.714285714286,1,gia_m2_ngoai_nguong
+4173,https://phongtro123.com/homestay-387-vu-tong-phan-day-du-do-chi-1-25tr-nguoi-pr314403.html,1250000.0,45.0,Khương Đình,Thanh Xuân,0,1,1,1,27777.777777777777,1,gia_m2_ngoai_nguong
+4186,https://phongtro123.com/chinh-chu-cho-thue-phong-tro-house-homeland-pr313959.html,3800000.0,15.0,Trung Giã,Sóc Sơn,0,0,0,0,253333.33333333334,1,ppm2_IQR
+4066,https://phongtro123.com/homestay-full-do-tai-khu-biet-thu-dong-tac-chi-tu-1-3-trieu-thang-mang-do-ca-nha-n-la-to-i-o-ngay-pr316987.html,1300000.0,80.0,Kim Liên,Đống Đa,0,1,1,1,16250.0,1,gia_m2_ngoai_nguong
+3992,https://phongtro123.com/cho-thue-can-ho-khep-kin-full-noi-that-moi-hoan-thien-pr583191.html,6000000.0,22.0,Kim Liên,Đống Đa,1,1,1,0,272727.2727272727,1,ppm2_IQR
+3855,https://phongtro123.com/tim-nam-o-ghep-can-ho-chung-cu-cao-cap-pr587225.html,4500000.0,100.0,Lạc Phượng,Nam từ liêm,0,1,0,1,45000.0,1,area_4sigma
+4064,https://phongtro123.com/cho-thue-phong-khep-kin-khong-chung-chu-pr317075.html,4000000.0,20.0,Phù Đổng,Gia Lâm,1,1,1,1,200000.0,1,ppm2_IQR_theo_quan
+4240,https://phongtro123.com/cho-thue-chung-cu-mi-ni-o-khu-vuc-dong-da-pr311594.html,7500000.0,35.0,Ô Chợ Dừa,Đống Đa,0,1,1,1,214285.7142857143,1,price_IQR_theo_quan
+4311,https://phongtro123.com/cho-thue-phong-tang-1-duoc-su-dung-day-du-tien-nghi-cua-nha-pr309335.html,1500000.0,35.0,Hà Đông,Hà Đông,0,0,0,1,42857.142857142855,1,price_IQR_theo_quan
+4298,https://phongtro123.com/gia-dinh-cho-thue-can-ho-hh3a-full-do-2pn-2vs-chi-viec-ve-o-7-tr-thang-pr309255.html,7000000.0,70.0,Hoàng Liệt,Hoàng Mai,0,0,0,0,100000.0,1,price_IQR_theo_quan
+4282,https://phongtro123.com/cho-thue-phong-gia-chi-1-2-trieu-bao-tron-dien-nuoc-wifi-pr310028.html,1200000.0,48.0,Tương Mai,Hoàng Mai,0,1,1,1,25000.0,1,gia_m2_ngoai_nguong
+4253,https://phongtro123.com/phong-tro-homestay-327-hoang-mai-pr311104.html,1200000.0,50.0,Tương Mai,Hoàng Mai,0,1,1,1,24000.0,1,gia_m2_ngoai_nguong
+4220,https://phongtro123.com/cho-thue-phong-o-so-91-nhat-chieu-tay-ho-mat-ho-tay-cach-2-con-rong-300m-pr312531.html,5500000.0,30.0,Hồng Hà,Đan Phượng,0,0,0,1,183333.33333333334,1,price_IQR_theo_quan
+4320,https://phongtro123.com/cho-thue-phong-gia-chi-1-trieu-1-nguoi-bao-tron-dien-nuoc-wifi-pr308977.html,1000000.0,50.0,Tương Mai,Hoàng Mai,0,1,1,1,20000.0,1,gia_m2_ngoai_nguong
+4452,https://phongtro123.com/cho-thue-phong-tro-600k-thang-gan-ben-xe-yen-nghia-pr305546.html,600000.0,13.0,Yên Nghĩa,Hà Đông,1,0,0,0,46153.846153846156,1,price_IQR_theo_quan
+4530,https://phongtro123.com/cho-thue-phong-tro-tong-dien-tich-70m-vuong-gan-khu-do-thi-mo-lao-ha-dong-pr303037.html,6500000.0,70.0,Hà Đông,Hà Đông,0,0,0,0,92857.14285714286,1,price_IQR_theo_quan

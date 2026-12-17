@@ -1,0 +1,11 @@
+{
+    "dataset": "filter_outliers_v3.csv",
+    "encoding": "target_encoding",
+    "cv_r2_mean": 0.6264127354196997,
+    "cv_r2_std": 0.012260434107312427,
+    "cv_mae_mean": 594628.0993452821,
+    "cv_rmse_mean": 823558.4321550318,
+    "training_time_mean": 0.1954422950744629,
+    "final_r2": 0.6145061919578496,
+    "n_folds": 5
+}

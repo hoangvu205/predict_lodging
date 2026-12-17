@@ -1,0 +1,21 @@
+{
+    "dataset": "filter_outliers_v3.csv",
+    "total_records": 16864,
+    "encoding": "one-hot",
+    "n_features": 117,
+    "cv_r2_mean": 0.5648034465327694,
+    "cv_r2_std": 0.0162137095876848,
+    "cv_mae_mean": 637036.8061627126,
+    "cv_mae_std": 10021.868910803312,
+    "cv_rmse_mean": 888889.9899369897,
+    "cv_rmse_std": 15595.223230227615,
+    "training_time_mean": 0.46288418769836426,
+    "final_r2": 0.5844827996517445,
+    "final_mae": 631934.7547204442,
+    "final_rmse": 867697.0727386879,
+    "model_params": {
+        "n_estimators": 100,
+        "max_depth": 10,
+        "random_state": 42
+    }
+}

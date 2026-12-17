@@ -1,0 +1,22 @@
+{
+    "dataset": "filter_outliers_v3.csv",
+    "total_records": 16864,
+    "encoding": "target_encoding",
+    "cv_r2_mean": 0.6264127354196997,
+    "cv_r2_std": 0.012260434107312427,
+    "cv_mae_mean": 594628.099345282,
+    "cv_mae_std": 6348.851608791676,
+    "cv_rmse_mean": 823558.4321550318,
+    "cv_rmse_std": 9044.826265905705,
+    "training_time_mean": 0.20453624725341796,
+    "final_r2": 0.6145061919578495,
+    "final_mae": 598505.3115700077,
+    "final_rmse": 836202.8817448447,
+    "model_params": {
+        "n_estimators": 100,
+        "max_depth": 10,
+        "random_state": 42
+    },
+    "n_ward_classes": 84,
+    "n_district_classes": 22
+}
