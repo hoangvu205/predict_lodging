@@ -1,30 +1,21 @@
-"""
-Train Random Forest Target Encoding + Log Score - Code tay
-Dữ liệu: D:\code\random_forest\data\filter_outliers_v3.csv
-Mục tiêu: Train model dùng Target Encoding + ghi log chi tiết scores mỗi fold
-"""
-
 import pandas as pd
 import numpy as np
 import joblib
 import json
 import os
 import time
-
-# Import custom RF class
-from rf_model import ManualRandomForest, target_encoding_train_test
 from sklearn.model_selection import train_test_split
-from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
-# ===== CONFIG =====
-DATA_PATH = r'D:\code\random_forest\data\filter_outliers_30f_v1.csv'
+from rf_model import ManualRandomForest, target_encoding_train_test
+
+# DATA_PATH = r'D:\\code\\random_forest\\data\\filter_outliers_hcm_final.csv'
+DATA_PATH = r'D:\\code\\random_forest\\data\\filter_outliers_hanoi_final.csv'
 MODEL_DIR = r'D:\\code\\random_forest\\model'
 OUTPUT_DIR = r'D:\\code\\random_forest\\output'
 RANDOM_STATES = [42, 43, 44, 45, 46]
 
 
 def load_data(data_path):
-    """Load dataset."""
     df = pd.read_csv(data_path)
     print("=== Data Overview ===")
     print("Shape:", df.shape)
@@ -35,15 +26,11 @@ def load_data(data_path):
 
 
 def main():
-    """Hàm chính - tập trung vào việc log score chi tiết."""
-    # Ensure model and output directories exist
     os.makedirs(MODEL_DIR, exist_ok=True)
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-    # Load data
     df = load_data(DATA_PATH)
 
-    # Prepare features and target
     X = df.drop(['id', 'url', 'price_vnd'], axis=1, errors='ignore')
     y = df['price_vnd']
 
@@ -51,24 +38,19 @@ def main():
     print("TARGET ENCODING + LOG SCORE DETAILED")
     print(f"{'='*60}")
 
-    # Collect results from each fold
     all_r2_scores = []
     all_mae_scores = []
     all_rmse_scores = []
     all_training_times = []
-
-    # Store per-fold details for logging
     fold_details = []
 
     for i, rs in enumerate(RANDOM_STATES):
         print(f"\n{'#'*20} FOLD {i+1} (random_state={rs}) {'#'*20}")
 
-        # Split data
         X_train, X_test, y_train, y_test = train_test_split(
             X, y, test_size=0.2, random_state=rs
         )
 
-        # Target Encoding
         X_train_encoded = X_train.copy()
         X_test_encoded = X_test.copy()
 
@@ -82,15 +64,13 @@ def main():
 
         overall_mean = float(y_train.mean())
 
-        # Train model sử dụng class ManualRandomForest
         rf = ManualRandomForest(n_estimators=100, max_depth=10, random_state=rs)
         rf.fit(X_train_encoded, y_train)
         all_training_times.append(rf.training_time)
 
-        # Predict
         y_pred = rf.predict(X_test_encoded)
 
-        # Calculate metrics
+        from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
         r2 = r2_score(y_test, y_pred)
         mae = mean_absolute_error(y_test, y_pred)
         rmse = np.sqrt(mean_squared_error(y_test, y_pred))
@@ -99,7 +79,6 @@ def main():
         all_mae_scores.append(mae)
         all_rmse_scores.append(rmse)
 
-        # Store fold details
         fold_detail = {
             'fold': i + 1,
             'random_state': rs,
@@ -121,7 +100,6 @@ def main():
         print(f"Training time: {rf.training_time:.2f} seconds")
         print(f"Train samples: {X_train.shape[0]}, Test samples: {X_test.shape[0]}")
 
-    # Calculate summary statistics
     r2_mean = np.mean(all_r2_scores)
     r2_std = np.std(all_r2_scores)
     mae_mean = np.mean(all_mae_scores)
@@ -142,12 +120,6 @@ def main():
     print(f"Training time: Mean = {training_time_mean:.2f} seconds")
     print(f"  - Individual times: {[f'{x:.2f}' for x in all_training_times]}")
 
-    # Train final model on full data
-    print(f"\n{'='*60}")
-    print("TRAIN FINAL MODEL ON FULL DATASET")
-    print(f"{'='*60}")
-
-    # Use the last fold's encoding or compute from full data
     rs = RANDOM_STATES[-1]
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=0.2, random_state=rs
@@ -166,7 +138,6 @@ def main():
 
     overall_mean = float(y_train.mean())
 
-    # Train model sử dụng class ManualRandomForest
     rf = ManualRandomForest(n_estimators=100, max_depth=10, random_state=42)
     rf.fit(X_train_encoded, y_train)
 
@@ -180,18 +151,15 @@ def main():
     print(f"Final RMSE: {final_rmse:,.0f} VND")
     print(f"Training time: {rf.training_time:.2f} seconds")
 
-    # Save model
     model_path = os.path.join(MODEL_DIR, 'random_forest_rent_target_encoding_log.pkl')
     rf.save(model_path)
     print(f"\nModel saved to: {model_path}")
 
-    # Save feature columns
     features = X_train_encoded.columns.tolist()
     features_path = os.path.join(MODEL_DIR, 'model_features_target_encoding_log.pkl')
     joblib.dump(features, features_path)
     print(f"Features saved to: {features_path}")
 
-    # Save detailed CV log
     log_data = {
         'dataset': 'filter_outliers_v3.csv',
         'total_records': df.shape[0],
@@ -224,13 +192,11 @@ def main():
         'n_encoded_features': len(X_train_encoded.columns)
     }
 
-    # Save to output directory
     log_path = os.path.join(OUTPUT_DIR, 'target_encoding_detailed_log.json')
     with open(log_path, 'w', encoding='utf-8') as f:
         json.dump(log_data, f, ensure_ascii=False, indent=4)
     print(f"\nDetailed CV log saved to: {log_path}")
 
-    # Save summary log to model directory too
     summary_log_path = os.path.join(MODEL_DIR, 'target_encoding_log_summary.json')
     summary_data = {
         'dataset': 'filter_outliers_v3.csv',
@@ -247,7 +213,6 @@ def main():
         json.dump(summary_data, f, ensure_ascii=False, indent=4)
     print(f"Summary log saved to: {summary_log_path}")
 
-    # Print feature importance
     importances = pd.DataFrame({
         'feature': X_train_encoded.columns,
         'importance': rf.feature_importances_
@@ -261,7 +226,6 @@ def main():
             feat_name = "unknown"
         print(f"  {i+1}. {feat_name}: {row.importance:.4f}")
 
-    # Print encoding samples
     print(f"\n=== Target Encoding Samples ===")
     print(f"Ward encoding sample (5 wards):")
     for i, (ward, val) in enumerate(list(ward_encoding.items())[:5]):

@@ -1,30 +1,21 @@
-"""
-Train Random Forest with Target Encoding - Code tay
-Dữ liệu: D:\code\random_forest\data\filter_outliers_v3.csv
-Mục tiêu: Train model dùng Target Encoding + 5-Fold CV + lưu model
-"""
-
 import pandas as pd
 import numpy as np
 import joblib
 import time
 import json
 import os
-
-# Import custom RF class
-from rf_model import ManualRandomForest, target_encoding_train_test
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
-# ===== CONFIG =====
-DATA_PATH = r'D:\\code\\random_forest\\data\\filter_outliers_30f_v1.csv'
+from rf_model import ManualRandomForest, target_encoding_train_test
+
+DATA_PATH = r'D:\\code\\random_forest\\data\\filter_outliers_v3.csv'
 MODEL_DIR = r'D:\\code\\random_forest\\model'
 RANDOM_STATE = 42
-N_ITERATIONS = 5  # 5-Fold CV
+N_ITERATIONS = 5
 
 
 def load_data(data_path):
-    """Load dataset."""
     df = pd.read_csv(data_path)
     print("=== Data Overview ===")
     print("Shape:", df.shape)
@@ -35,11 +26,6 @@ def load_data(data_path):
 
 
 def cross_validation_rf_with_target_encoding(X, y, n_folds=5, random_states=None):
-    """
-    5-Fold Cross Validation với Target Encoding.
-    Quan trọng: Target encoding phải được tính từ training fold thôi,
-    không dùng toàn bộ dữ liệu (tránh data leakage).
-    """
     if random_states is None:
         random_states = [42, 43, 44, 45, 46]
 
@@ -54,40 +40,29 @@ def cross_validation_rf_with_target_encoding(X, y, n_folds=5, random_states=None
     for i, rs in enumerate(random_states):
         print(f"\n--- Round {i+1} (random_state={rs}) ---")
 
-        # Split data
         X_train, X_test, y_train, y_test = train_test_split(
             X, y, test_size=0.2, random_state=rs
         )
 
-        # Target Encoding (chỉ dùng training data để tính encoding!)
         X_train_encoded = X_train.copy()
         X_test_encoded = X_test.copy()
 
-        # Encode ward
         X_train_encoded, X_test_encoded, ward_encoding = target_encoding_train_test(
             X_train_encoded, X_test_encoded, y_train, 'ward'
         )
 
-        # Encode district
         X_train_encoded, X_test_encoded, district_encoding = target_encoding_train_test(
             X_train_encoded, X_test_encoded, y_train, 'district'
         )
 
-        # Overall mean (fallback)
         overall_mean = float(y_train.mean())
 
-        print(f"Ward encoding classes: {len(ward_encoding)}")
-        print(f"District encoding classes: {len(district_encoding)}")
-
-        # Train model sử dụng class ManualRandomForest
         rf = ManualRandomForest(n_estimators=100, max_depth=10, random_state=rs)
         rf.fit(X_train_encoded, y_train)
         training_times.append(rf.training_time)
 
-        # Predict
         y_pred = rf.predict(X_test_encoded)
 
-        # Evaluate
         mae = mean_absolute_error(y_test, y_pred)
         mse = mean_squared_error(y_test, y_pred)
         rmse = np.sqrt(mse)
@@ -103,7 +78,6 @@ def cross_validation_rf_with_target_encoding(X, y, n_folds=5, random_states=None
         print(f"R2: {r2:.4f}")
         print(f"Training time: {rf.training_time:.2f} seconds")
 
-    # Summary
     r2_mean = np.mean(r2_scores)
     r2_std = np.std(r2_scores)
     mae_mean = np.mean(mae_scores)
@@ -136,50 +110,39 @@ def cross_validation_rf_with_target_encoding(X, y, n_folds=5, random_states=None
 
 
 def main():
-    """Hàm chính."""
-    # Ensure model directory exists
     os.makedirs(MODEL_DIR, exist_ok=True)
 
-    # Load data
     df = load_data(DATA_PATH)
 
-    # Prepare features and target
     X = df.drop(['id', 'url', 'price_vnd'], axis=1, errors='ignore')
     y = df['price_vnd']
 
-    # 5-Fold Cross Validation với Target Encoding
+    print("\n=== 5-Fold Cross Validation (Target Encoding) ===")
     cv_results = cross_validation_rf_with_target_encoding(X, y, n_folds=N_ITERATIONS)
 
-    # Train final model on full data sử dụng encoding từ fold cuối
     print("\n=== Train Final Model on Full Data ===")
 
-    # Use last random state's encoding
-    rs = 46  # Last random state
+    rs = 46
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=0.2, random_state=rs
     )
 
-    # Target Encoding
     X_train_encoded = X_train.copy()
     X_test_encoded = X_test.copy()
 
-    # Encode ward
     X_train_encoded, X_test_encoded, ward_encoding = target_encoding_train_test(
         X_train_encoded, X_test_encoded, y_train, 'ward'
     )
 
-    # Encode district
     X_train_encoded, X_test_encoded, district_encoding = target_encoding_train_test(
         X_train_encoded, X_test_encoded, y_train, 'district'
     )
 
     overall_mean = float(y_train.mean())
 
-    # Train model sử dụng class ManualRandomForest
     rf = ManualRandomForest(n_estimators=100, max_depth=10, random_state=42)
     rf.fit(X_train_encoded, y_train)
 
-    # Evaluate
     y_pred = rf.predict(X_test_encoded)
     final_r2 = r2_score(y_test, y_pred)
     final_mae = mean_absolute_error(y_test, y_pred)
@@ -190,18 +153,15 @@ def main():
     print(f"Final RMSE: {final_rmse:,.0f} VND")
     print(f"Training time: {rf.training_time:.2f} seconds")
 
-    # Save model
     model_path = os.path.join(MODEL_DIR, 'random_forest_rent_target_encoding.pkl')
     rf.save(model_path)
     print(f"\nModel saved to: {model_path}")
 
-    # Save feature columns
     features = X_train_encoded.columns.tolist()
     features_path = os.path.join(MODEL_DIR, 'model_features_target_encoding.pkl')
     joblib.dump(features, features_path)
     print(f"Features saved to: {features_path}")
 
-    # Save CV log
     log_data = {
         'dataset': 'filter_outliers_v3.csv',
         'total_records': df.shape[0],
@@ -230,7 +190,6 @@ def main():
         json.dump(log_data, f, ensure_ascii=False, indent=4)
     print(f"CV log saved to: {log_path}")
 
-    # Print feature importance
     importances = pd.DataFrame({
         'feature': X_train_encoded.columns,
         'importance': rf.feature_importances_
@@ -244,7 +203,6 @@ def main():
             feat_name = "unknown"
         print(f"  {i+1}. {feat_name}: {row.importance:.4f}")
 
-    # Print ward/district encoding samples
     print(f"\n=== Target Encoding Samples ===")
     print(f"Ward encoding sample (3 wards):")
     for i, (ward, val) in enumerate(list(ward_encoding.items())[:3]):
